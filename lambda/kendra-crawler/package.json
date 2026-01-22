@@ -10,8 +10,8 @@
   "license": "ISC",
   "dependencies": {
     "chrome-aws-lambda": "^5.5.0",
-    "lodash": "^4.17.20",
-    "pdfreader": "^1.2.8",
+    "lodash": "^4.17.23",
+    "pdfreader": "^3.0.8",
     "puppeteer-core": "^5.5.0"
   }
 }
